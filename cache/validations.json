@@ -2,6 +2,108 @@
   "version": "3.4",
   "log": [
     {
+      "contracts/mocks/MockERC20.sol:MockERC20": {
+        "src": "contracts/mocks/MockERC20.sol:9",
+        "version": {
+          "withMetadata": "9c382590c2890e487952415b1b8e005a46722fa2019cee8ca48c9f046c9d4bcd",
+          "withoutMetadata": "69b0de0334e131bc6e2f9d7005f3c5cf90d73d7ee87a77adeb13a00bf8ba34bb",
+          "linkedWithoutMetadata": "69b0de0334e131bc6e2f9d7005f3c5cf90d73d7ee87a77adeb13a00bf8ba34bb"
+        },
+        "inherit": [],
+        "libraries": [],
+        "methods": [
+          "(string,string)",
+          "approve(address,uint256)",
+          "transfer(address,uint256)",
+          "transferFrom(address,address,uint256)",
+          "mint(address,uint256)"
+        ],
+        "linkReferences": [],
+        "errors": [
+          {
+            "kind": "constructor",
+            "contract": "MockERC20",
+            "src": "contracts/mocks/MockERC20.sol:20"
+          },
+          {
+            "kind": "state-variable-immutable",
+            "name": "decimals",
+            "src": "contracts/mocks/MockERC20.sol:11"
+          }
+        ],
+        "layout": {
+          "storage": [
+            {
+              "label": "name",
+              "offset": 0,
+              "slot": "0",
+              "type": "t_string_storage",
+              "contract": "MockERC20",
+              "src": "contracts/mocks/MockERC20.sol:10"
+            },
+            {
+              "label": "symbol",
+              "offset": 0,
+              "slot": "1",
+              "type": "t_string_storage",
+              "contract": "MockERC20",
+              "src": "contracts/mocks/MockERC20.sol:11"
+            },
+            {
+              "label": "totalSupply",
+              "offset": 0,
+              "slot": "2",
+              "type": "t_uint256",
+              "contract": "MockERC20",
+              "src": "contracts/mocks/MockERC20.sol:14"
+            },
+            {
+              "label": "balanceOf",
+              "offset": 0,
+              "slot": "3",
+              "type": "t_mapping(t_address,t_uint256)",
+              "contract": "MockERC20",
+              "src": "contracts/mocks/MockERC20.sol:14"
+            },
+            {
+              "label": "allowance",
+              "offset": 0,
+              "slot": "4",
+              "type": "t_mapping(t_address,t_mapping(t_address,t_uint256))",
+              "contract": "MockERC20",
+              "src": "contracts/mocks/MockERC20.sol:15"
+            }
+          ],
+          "types": {
+            "t_address": {
+              "label": "address",
+              "numberOfBytes": "20"
+            },
+            "t_mapping(t_address,t_mapping(t_address,t_uint256))": {
+              "label": "mapping(address => mapping(address => uint256))",
+              "numberOfBytes": "32"
+            },
+            "t_mapping(t_address,t_uint256)": {
+              "label": "mapping(address => uint256)",
+              "numberOfBytes": "32"
+            },
+            "t_string_storage": {
+              "label": "string",
+              "numberOfBytes": "32"
+            },
+            "t_uint256": {
+              "label": "uint256",
+              "numberOfBytes": "32"
+            }
+          },
+          "layoutVersion": "1.2",
+          "flat": true,
+          "namespaces": {}
+        },
+        "solcVersion": "0.8.19"
+      }
+    },
+    {
       "@openzeppelin/contracts-upgradeable/access/AccessControlEnumerableUpgradeable.sol:AccessControlEnumerableUpgradeable": {
         "src": "@openzeppelin/contracts-upgradeable/access/AccessControlEnumerableUpgradeable.sol:14",
         "inherit": [
