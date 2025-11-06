@@ -1,0 +1,10 @@
+{
+  "_format": "hh-sol-artifact-1",
+  "contractName": "EnumerableSetUpgradeable",
+  "sourceName": "@openzeppelin/contracts-upgradeable/utils/structs/EnumerableSetUpgradeable.sol",
+  "abi": [],
+  "bytecode": "0x60808060405234601757603a9081601d823930815050f35b600080fdfe600080fdfea2646970667358221220090f3c5afbdfb4e8074b1607a8ce2046a918ea95de2b7d3a5125f5ab86a67b4264736f6c63430008130033",
+  "deployedBytecode": "0x600080fdfea2646970667358221220090f3c5afbdfb4e8074b1607a8ce2046a918ea95de2b7d3a5125f5ab86a67b4264736f6c63430008130033",
+  "linkReferences": {},
+  "deployedLinkReferences": {}
+}

@@ -37,8 +37,8 @@ npm install
 创建 `.env.local` 文件并配置以下环境变量：
 
 ```env
-# GuideCoin 合约地址
-NEXT_PUBLIC_GUIDECOIN_ADDRESS=0x5FbDB2315678afecb367f032d93F642f64180aa3
+# VITA 合约地址
+NEXT_PUBLIC_VITA_ADDRESS=0x5FbDB2315678afecb367f032d93F642f64180aa3
 
 # 网络配置
 NEXT_PUBLIC_CHAIN_ID=31337
@@ -86,7 +86,7 @@ frontend/
 ## 主要功能
 
 ### 1. 仪表板概览
-- 实时显示 GUIDE 代币余额
+- 实时显示 VITA 代币余额
 - 专利资产数量和总估值
 - 合规状态监控
 - 收益统计概览

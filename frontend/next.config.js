@@ -4,7 +4,7 @@ const nextConfig = {
     domains: ['ipfs.io', 'gateway.pinata.cloud'],
   },
   env: {
-    REACT_APP_GUIDECOIN_ADDRESS: process.env.REACT_APP_GUIDECOIN_ADDRESS,
+    NEXT_PUBLIC_VITA_ADDRESS: process.env.NEXT_PUBLIC_VITA_ADDRESS,
   },
   webpack: (config) => {
     config.resolve.fallback = {

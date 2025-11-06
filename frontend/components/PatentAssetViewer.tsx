@@ -33,7 +33,7 @@ const PatentAssetViewer = () => {
 
   // 获取专利数量
   const { data: patentCount } = useReadContract({
-    address: process.env.NEXT_PUBLIC_GUIDECOIN_ADDRESS as `0x${string}`,
+    address: process.env.NEXT_PUBLIC_VITA_ADDRESS as `0x${string}`,
     abi: [
       {
         name: 'getPatentCount',
@@ -48,7 +48,7 @@ const PatentAssetViewer = () => {
 
   // 获取专利列表
   const { data: patentNumbers } = useReadContract({
-    address: process.env.NEXT_PUBLIC_GUIDECOIN_ADDRESS as `0x${string}`,
+    address: process.env.NEXT_PUBLIC_VITA_ADDRESS as `0x${string}`,
     abi: [
       {
         name: 'getPatentNumbers',
@@ -63,7 +63,7 @@ const PatentAssetViewer = () => {
 
   // 获取选中专利的详细信息
   const { data: patentDetails } = useReadContract({
-    address: process.env.NEXT_PUBLIC_GUIDECOIN_ADDRESS as `0x${string}`,
+    address: process.env.NEXT_PUBLIC_VITA_ADDRESS as `0x${string}`,
     abi: [
       {
         name: 'patents',
@@ -95,7 +95,7 @@ const PatentAssetViewer = () => {
 
   // 获取资产支撑比率
   const { data: backingRatio } = useReadContract({
-    address: process.env.NEXT_PUBLIC_GUIDECOIN_ADDRESS as `0x${string}`,
+    address: process.env.NEXT_PUBLIC_VITA_ADDRESS as `0x${string}`,
     abi: [
       {
         name: 'getBackingRatio',
@@ -139,7 +139,7 @@ const PatentAssetViewer = () => {
             {backingRatio ? formatEther(backingRatio) : '0'} USD
           </div>
           <p className="text-gray-600 dark:text-gray-400 text-lg">
-            每 GUIDE 代币的资产支撑价值
+            每 VITA 代币的资产支撑价值
           </p>
         </div>
       </motion.div>

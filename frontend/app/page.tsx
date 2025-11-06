@@ -25,9 +25,9 @@ const Dashboard = () => {
   const { address, isConnected } = useAccount()
   const [activeTab, setActiveTab] = useState('overview')
 
-  // GuideCoin 合约读取
+  // VITA 合约读取
   const { data: guideBalance } = useReadContract({
-    address: process.env.NEXT_PUBLIC_GUIDECOIN_ADDRESS as `0x${string}`,
+    address: process.env.NEXT_PUBLIC_VITA_ADDRESS as `0x${string}`,
     abi: [
       {
         name: 'balanceOf',
@@ -43,7 +43,7 @@ const Dashboard = () => {
   })
 
   const { data: totalPatentValuation } = useReadContract({
-    address: process.env.NEXT_PUBLIC_GUIDECOIN_ADDRESS as `0x${string}`,
+    address: process.env.NEXT_PUBLIC_VITA_ADDRESS as `0x${string}`,
     abi: [
       {
         name: 'totalPatentValuation',
@@ -57,7 +57,7 @@ const Dashboard = () => {
   })
 
   const { data: patentCount } = useReadContract({
-    address: process.env.NEXT_PUBLIC_GUIDECOIN_ADDRESS as `0x${string}`,
+    address: process.env.NEXT_PUBLIC_VITA_ADDRESS as `0x${string}`,
     abi: [
       {
         name: 'getPatentCount',
@@ -98,7 +98,7 @@ const Dashboard = () => {
           </motion.div>
           
           <h1 className="text-4xl font-bold text-white mb-4">
-            GuideCoin
+            VITA
           </h1>
           <p className="text-xl text-white/80 mb-8">
             专利资产代币化平台
@@ -130,7 +130,7 @@ const Dashboard = () => {
                 <Wallet className="w-6 h-6 text-white" />
               </div>
               <h1 className="text-3xl font-bold text-gray-900 dark:text-white">
-                GuideCoin
+                VITA
               </h1>
             </motion.div>
             
@@ -140,9 +140,9 @@ const Dashboard = () => {
               animate={{ opacity: 1, x: 0 }}
             >
               <div className="text-right">
-                <p className="text-sm text-gray-600 dark:text-gray-400">GUIDE 余额</p>
+                <p className="text-sm text-gray-600 dark:text-gray-400">VITA 余额</p>
                 <p className="font-semibold text-gray-900 dark:text-white">
-                  {guideBalance ? formatEther(guideBalance) : '0'} GUIDE
+                  {guideBalance ? formatEther(guideBalance) : '0'} VITA
                 </p>
               </div>
               <ConnectKitButton />
@@ -208,7 +208,7 @@ const OverviewTab = ({ totalValuation, patentCount, guideBalance }: {
 }) => {
   const stats = [
     {
-      title: '我的 GUIDE 余额',
+      title: '我的 VITA 余额',
       value: guideBalance ? formatEther(guideBalance) : '0',
       icon: TrendingUp,
       color: 'from-blue-500 to-blue-600',
@@ -246,7 +246,7 @@ const OverviewTab = ({ totalValuation, patentCount, guideBalance }: {
         transition={{ delay: 0.1 }}
       >
         <h2 className="text-3xl font-bold text-gray-900 dark:text-white mb-4">
-          GuideCoin 平台概览
+          VITA 平台概览
         </h2>
         <p className="text-lg text-gray-600 dark:text-gray-400">
           多专利资产支撑的统一代币平台

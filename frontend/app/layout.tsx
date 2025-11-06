@@ -6,10 +6,10 @@ import { Provider } from './providers'
 const inter = Inter({ subsets: ['latin'] })
 
 export const metadata: Metadata = {
-  title: 'GuideCoin - 专利资产代币化平台',
+  title: 'VITA - 专利资产代币化平台',
   description: '基于区块链的生物医药专利资产代币化平台，实现专利价值的数字化和流动性',
-  keywords: ['区块链', '专利', '代币化', 'RWA', '生物医药', 'GuideCoin'],
-  authors: [{ name: 'GuideCoin Team' }],
+  keywords: ['区块链', '专利', '代币化', 'RWA', '生物医药', 'VITA'],
+  authors: [{ name: 'VITA Team' }],
 }
 
 export const viewport = {
